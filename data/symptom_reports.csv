@@ -1,0 +1,32 @@
+record_no,zone_id,reported_hour,symptom_label,symptom_en,severity,in_model_snapshot
+1,1,2026-05-12 20:00,Difficulté respiratoire,Breathing difficulty,severe,1
+2,5,2026-05-13 08:00,Nausée,Nausea,mild,1
+3,3,2026-05-13 14:00,Irritation des yeux,Eye irritation,moderate,1
+4,2,2026-05-13 15:00,Maux de tête,Headache,mild,1
+5,3,2026-05-13 16:00,Maux de gorge,Sore throat,mild,1
+6,2,2026-05-13 17:00,Toux sèche,Dry cough,moderate,1
+7,2,2026-05-13 18:00,Toux sèche,Dry cough,severe,1
+8,6,2026-05-13 23:00,Dry Cough,Dry cough,mild,1
+9,1,2026-07-03 15:00,Headache,Headache,severe,1
+10,2,2026-08-20 20:00,Dry Cough,Dry cough,moderate,1
+11,2,2026-08-20 20:00,Dry Cough,Dry cough,severe,1
+12,3,2026-08-20 20:00,Eye Irritation,Eye irritation,severe,1
+13,3,2026-09-14 18:00,Nausea,Nausea,moderate,1
+14,1,2026-09-15 18:00,Dry Cough,Dry cough,mild,1
+15,2,2026-09-15 18:00,Sore Throat,Sore throat,mild,1
+16,2,2026-09-15 18:00,Sore Throat,Sore throat,mild,1
+17,2,2026-09-15 18:00,Sore Throat,Sore throat,mild,1
+18,3,2026-09-15 18:00,Eye Irritation,Eye irritation,mild,1
+19,3,2026-09-15 18:00,Dry Cough,Dry cough,mild,1
+20,3,2026-09-15 18:00,Dry Cough,Dry cough,mild,1
+21,4,2026-09-15 18:00,Dry Cough,Dry cough,mild,1
+22,1,2026-10-02 00:00,Irritation des yeux,Eye irritation,mild,0
+23,1,2026-10-02 00:00,Toux,Cough,mild,0
+24,2,2026-10-02 00:00,Irritation des yeux,Eye irritation,mild,0
+25,2,2026-10-02 00:00,Toux,Cough,mild,0
+26,2,2026-10-02 00:00,Toux,Cough,moderate,0
+27,3,2026-10-02 00:00,Irritation des yeux,Eye irritation,mild,0
+28,3,2026-10-02 00:00,Toux,Cough,mild,0
+29,3,2026-10-02 00:00,Toux,Cough,moderate,0
+30,4,2026-10-02 00:00,Irritation des yeux,Eye irritation,mild,0
+31,4,2026-10-02 00:00,Toux,Cough,mild,0
